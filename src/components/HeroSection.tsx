@@ -48,7 +48,7 @@ export default function HeroSection() {
         {/* Text Overlay (Forçado no topo da tela, isolado do vídeo) */}
         <motion.div
           style={{ opacity: textOpacity, y: textY, scale: textScale }}
-          className="absolute top-[25dvh] md:top-[15dvh] left-0 right-0 z-20 w-full px-6 flex flex-col items-center text-center pointer-events-none"
+          className="absolute top-[130px] lg:top-[16dvh] left-0 right-0 z-20 w-full px-6 flex flex-col items-center text-center pointer-events-none"
         >
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -96,7 +96,7 @@ export default function HeroSection() {
         </div>
 
         {/* Background Video (Com máscara avançada e blend mode para o fundo desaparecer, aparece apenas a partir de tablets) */}
-        <div className="hidden md:flex absolute bottom-0 left-0 right-0 h-[65dvh] w-full justify-center items-end pb-8 pointer-events-none">
+        <div className="hidden md:flex absolute bottom-0 left-0 right-0 h-[50dvh] lg:h-[55dvh] 2xl:h-[65dvh] w-full justify-center items-end pb-4 lg:pb-8 pointer-events-none">
           <motion.video
             ref={videoRef}
             src="/videos/videoNote.mp4"
