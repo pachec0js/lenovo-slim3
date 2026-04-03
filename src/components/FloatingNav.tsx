@@ -21,14 +21,17 @@ export default function FloatingNav() {
       </div>
 
       <div className="flex items-center gap-4">
-        <motion.button
+        <motion.a
+          href="https://www.lenovo.com/br/pt/p/laptops/ideapad/ideapad-s-series/lenovo-ideapad-slim-3-gen-10-15-inch-amd/len101i0121"
+          target="_blank"
+          rel="noopener noreferrer"
           whileHover={{ scale: 1.02, y: -1 }}
           whileTap={{ scale: 0.98 }}
           className="hidden md:flex items-center gap-2 bg-primary text-white px-5 py-2 rounded-full text-sm font-medium shadow-[0_4px_14px_0_rgba(41,78,149,0.39)]"
         >
           <ShoppingCart weight="bold" size={16} />
           <span>Comprar Agora</span>
-        </motion.button>
+        </motion.a>
         <button className="md:hidden text-zinc-950">
           <List size={24} />
         </button>
