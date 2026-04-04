@@ -7,11 +7,11 @@ export default function FloatingNav() {
       initial={{ y: -100, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
       transition={{ type: "spring", stiffness: 100, damping: 20 }}
-      className="fixed top-6 left-1/2 -translate-x-1/2 z-50 w-[90%] liquid-glass rounded-full px-6 py-4 flex items-center justify-between shadow-2xl"
+      className="fixed top-6 left-1/2 -translate-x-1/2 z-50 w-[90%] liquid-glass rounded-full px-6 py-4 flex items-center justify-center md:justify-between shadow-2xl"
     >
       <div className="flex items-center gap-3">
         <Laptop weight="duotone" size={24} className="text-primary" />
-        <span className="font-semibold tracking-tight text-sm text-zinc-950">IdeaPad Slim 3</span>
+        <span className="font-semibold tracking-tight text-sm text-zinc-950 md:justify-center">IdeaPad Slim 3</span>
       </div>
 
       <div className="hidden md:flex items-center gap-8 text-sm font-medium text-zinc-600">
@@ -32,9 +32,7 @@ export default function FloatingNav() {
           <ShoppingCart weight="bold" size={16} />
           <span>Comprar Agora</span>
         </motion.a>
-        <button className="md:hidden text-zinc-950">
-          <List size={24} />
-        </button>
+
       </div>
     </motion.nav>
   );
