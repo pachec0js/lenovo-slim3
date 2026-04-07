@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Laptop, ShoppingCart, List } from '@phosphor-icons/react';
+import { Laptop, ShoppingCart } from '@phosphor-icons/react';
 
 export default function FloatingNav() {
   return (
